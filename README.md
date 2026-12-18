@@ -12,7 +12,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/Optmst0118/C10B-Smart-Vinyl"><img src="art/vinyl.png" width="49%" alt="C10B Smart Vinyl · Control music with a motorized dial"></a>
-  <a href="#codexmenubar"><img src="art/menu.png" width="49%" alt="CodexMenuBar · Switch accounts and check usage on Mac"></a>
+  <a href="#user-content-codexmenubar"><img src="art/menu.png" width="49%" alt="CodexMenuBar · Switch accounts and check usage on Mac"></a>
 </p>
 
 ## Experiments
