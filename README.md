@@ -1,4 +1,4 @@
-<img src="art/showcase/tony.svg" width="100%" alt="Tony — pixel lettering above a mountain sunset">
+<img src="art/showcase/tony.svg" width="100%" alt="Tony — monochrome pixel lettering with blue and orange accents">
 
 **Hi, I’m Tony.** I study engineering at GTIIT. I build apps for iPhone and Mac, experiment with robotics, and design parts for 3D printing.
 
@@ -25,7 +25,6 @@
 - **AI Inbox** — Turning shared links into searchable Markdown.
 - **Autonomous rover** — Testing path following and motion control.
 - **Air quality monitor** — Connecting an air quality sensor to ESPHome.
-- **广蚁夜行** — An AI short film about a campus sculpture after dark.
 
 ## What I like building
 
