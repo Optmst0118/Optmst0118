@@ -1,34 +1,32 @@
-<img src="art/studio.jpg" width="100%" alt="A silver phone, a notebook and a robotic arm">
+<img src="art/showcase/tony.svg" width="100%" alt="Tony — pixel lettering above a mountain sunset">
 
-# ▟▛ Hi, I’m Tony.
+**Hi, I’m Tony.** I study engineering at GTIIT. I build apps for iPhone and Mac, experiment with robotics, and design parts for 3D printing.
 
-I study engineering at GTIIT. I build apps for iPhone and Mac, experiment with robotics, and design parts for 3D printing.
+<p><a href="https://github.com/Optmst0118/gtiit-campus-ios"><img src="art/showcase/campus.svg" width="100%" alt="GTIIT Campus Assistant — Classes, assignments and shuttle times in one unofficial iPhone app."></a></p>
 
-## `■□□ 01` Selected builds
+<p><a href="https://github.com/Optmst0118/FileFilter-Studio"><img src="art/showcase/files.svg" width="100%" alt="FileFilter Studio — See where your files will land before you move them on Mac."></a></p>
 
-- `iOS` **[GTIIT Campus Assistant](https://github.com/Optmst0118/gtiit-campus-ios)**  
-  An unofficial iPhone app for checking classes, assignments and campus buses.
+<p><a href="https://github.com/Optmst0118/luma-studio-public"><img src="art/showcase/luma.svg" width="100%" alt="Luma Studio — A local Windows darkroom, from the first selection to the final print."></a></p>
 
-- `macOS` **[FileFilter Studio](https://github.com/Optmst0118/FileFilter-Studio)**  
-  Preview where each file will go before you move it.
+<p><a href="https://github.com/Optmst0118/C10B-Smart-Vinyl"><img src="art/showcase/vinyl.svg" width="100%" alt="C10B Smart Vinyl — A motorized desk dial for controlling music by touch."></a></p>
 
-- `Windows` **[Luma Studio](https://github.com/Optmst0118/luma-studio-public)**  
-  A local darkroom for selecting, editing, exporting and printing photos.
+<details>
+<summary>Project links and descriptions</summary>
 
-- `Hardware` **[C10B Smart Vinyl](https://github.com/Optmst0118/C10B-Smart-Vinyl)**  
-  A motorized dial that puts music controls on my desk.
+- [GTIIT Campus Assistant](https://github.com/Optmst0118/gtiit-campus-ios) — Classes, assignments and shuttle times in one unofficial iPhone app.
+- [FileFilter Studio](https://github.com/Optmst0118/FileFilter-Studio) — See where your files will land before you move them on Mac.
+- [Luma Studio](https://github.com/Optmst0118/luma-studio-public) — A local Windows darkroom, from the first selection to the final print.
+- [C10B Smart Vinyl](https://github.com/Optmst0118/C10B-Smart-Vinyl) — A motorized desk dial for controlling music by touch.
 
-## `■■□ 02` Experiments
+</details>
 
-- `▤` **AI Inbox** — Turning shared links into searchable Markdown.
-- `▰` **Autonomous rover** — Testing how a small rover follows a path and controls its motion.
-- `▥` **Air quality monitor** — Connecting an air quality sensor to ESPHome.
-- `▣` **广蚁夜行** — An AI short film about a campus sculpture after dark.
+## Experiments
 
-## `■■■ 03` What I like building
+- **AI Inbox** — Turning shared links into searchable Markdown.
+- **Autonomous rover** — Testing path following and motion control.
+- **Air quality monitor** — Connecting an air quality sensor to ESPHome.
+- **广蚁夜行** — An AI short film about a campus sculpture after dark.
 
-I like tools that fit into my day. Here are three questions I keep coming back to.
+## What I like building
 
-- `01` **At a glance** — Can I see my next class without opening an app?
-- `02` **By touch** — What feels better with a physical dial?
-- `03` **From memory** — Can an AI assistant find a link I saved weeks ago?
+I like tools that fit into my day, from a widget that shows my next class to a physical dial that controls my music. Lately I’ve been thinking about how an AI assistant could find a link I saved weeks ago.
