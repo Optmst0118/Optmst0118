@@ -14,7 +14,7 @@ I study engineering at GTIIT. I build apps for iPhone and Mac, experiment with r
 | [GTIIT Campus Assistant](https://github.com/Optmst0118/gtiit-campus-ios) | Classes, assignments and campus buses in an unofficial iPhone app. |
 | [FileFilter Studio](https://github.com/Optmst0118/FileFilter-Studio) | A Mac workspace for checking where files will go before moving them. |
 | [C10B Smart Vinyl](https://github.com/Optmst0118/C10B-Smart-Vinyl) | A motorized desk dial for controlling music. |
-| **Luma Studio** | A local Windows darkroom for selecting, editing, exporting and printing photos. |
+| [Luma Studio](https://github.com/Optmst0118/luma-studio-public) | A local Windows darkroom for selecting, editing, exporting and printing photos. |
 
 ## 02 · Workbench
 
