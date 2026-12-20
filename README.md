@@ -1,26 +1,34 @@
-# Hi, I’m Tony.
+<img src="art/studio.jpg" width="100%" alt="A silver phone, a notebook and a robotic arm">
 
-```text
-▛▀▀▜  T O N Y   /   S T U D I O
-▙▄▄▟  SOFTWARE  ·  PHOTO  ·  HARDWARE
-```
+# ▟▛ Hi, I’m Tony.
 
 I study engineering at GTIIT. I build apps for iPhone and Mac, experiment with robotics, and design parts for 3D printing.
 
-## 01 · Selected builds
+## `■□□ 01` Selected builds
 
-| Project | What it does |
-| :-- | :-- |
-| [GTIIT Campus Assistant](https://github.com/Optmst0118/gtiit-campus-ios) | Classes, assignments and campus buses in an unofficial iPhone app. |
-| [FileFilter Studio](https://github.com/Optmst0118/FileFilter-Studio) | A Mac workspace for checking where files will go before moving them. |
-| [C10B Smart Vinyl](https://github.com/Optmst0118/C10B-Smart-Vinyl) | A motorized desk dial for controlling music. |
-| [Luma Studio](https://github.com/Optmst0118/luma-studio-public) | A local Windows darkroom for selecting, editing, exporting and printing photos. |
+- `iOS` **[GTIIT Campus Assistant](https://github.com/Optmst0118/gtiit-campus-ios)**  
+  An unofficial iPhone app for checking classes, assignments and campus buses.
 
-## 02 · Workbench
+- `macOS` **[FileFilter Studio](https://github.com/Optmst0118/FileFilter-Studio)**  
+  Preview where each file will go before you move it.
 
-- **AI Inbox** · Turning shared links into searchable Markdown.
-- **Autonomous rover** · Testing path following and motion control.
-- **Air quality monitor** · Connecting a sensor to ESPHome.
-- **广蚁夜行** · An AI short film about a campus sculpture after dark.
+- `Windows` **[Luma Studio](https://github.com/Optmst0118/luma-studio-public)**  
+  A local darkroom for selecting, editing, exporting and printing photos.
 
-I like building tools I can use every day, from a widget that shows my next class to a physical dial that changes how I listen to music.
+- `Hardware` **[C10B Smart Vinyl](https://github.com/Optmst0118/C10B-Smart-Vinyl)**  
+  A motorized dial that puts music controls on my desk.
+
+## `■■□ 02` Experiments
+
+- `▤` **AI Inbox** — Turning shared links into searchable Markdown.
+- `▰` **Autonomous rover** — Testing how a small rover follows a path and controls its motion.
+- `▥` **Air quality monitor** — Connecting an air quality sensor to ESPHome.
+- `▣` **广蚁夜行** — An AI short film about a campus sculpture after dark.
+
+## `■■■ 03` What I like building
+
+I like tools that fit into my day. Here are three questions I keep coming back to.
+
+- `01` **At a glance** — Can I see my next class without opening an app?
+- `02` **By touch** — What feels better with a physical dial?
+- `03` **From memory** — Can an AI assistant find a link I saved weeks ago?
